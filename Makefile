@@ -4,7 +4,7 @@
 MAKEFILE_DIR := $(shell dirname $(realpath $(firstword $(MAKEFILE_LIST))))
 
 # Variables
-TOP = sky130_chipalooza_analog_project
+TOP = sky130_adbm_ip__biquad
 
 .DEFAULT_GOAL := help
 
