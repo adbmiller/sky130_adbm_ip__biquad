@@ -1,0 +1,37 @@
+v {xschem version=3.4.4 file_version=1.2}
+G {}
+K {type=primitive
+format="@name @pinlist fdamp_ideal A0=@A0 GBW=@GBW"
+template="name=x1 A0=1e4 GBW=30e6"
+device_model="* fdamp_ideal: vod = A(s) * (inp - inn), one pole, output CM = vcm
+.subckt fdamp_ideal inp inn outp outn vcm params: A0=1e4 GBW=30e6
+G1 0 x inp inn \{6.2832*GBW*1e-12\}
+R1 x 0 \{A0/(6.2832*GBW*1e-12)\}
+C1 x 0 1p
+E1 outp vcm x 0 0.5
+E2 outn vcm x 0 -0.5
+.ends"
+}
+V {}
+S {}
+E {}
+L 4 -40 -100 -40 100 {}
+L 4 -40 -100 50 0 {}
+L 4 -40 100 50 0 {}
+L 4 -60 -50 -40 -50 {}
+L 4 -60 50 -40 50 {}
+L 4 5 -50 60 -50 {}
+L 4 5 50 60 50 {}
+L 7 0 55.56 0 110 {}
+B 5 -62.5 47.5 -57.5 52.5 {name=inp dir=in}
+B 5 -62.5 -52.5 -57.5 -47.5 {name=inn dir=in}
+B 5 57.5 -52.5 62.5 -47.5 {name=outp dir=out}
+B 5 57.5 47.5 62.5 52.5 {name=outn dir=out}
+B 5 -2.5 107.5 2.5 112.5 {name=vcm dir=in}
+T {+} -34 38 0 0 0.4 0.4 {}
+T {-} -34 -62 0 0 0.4 0.4 {}
+T {+} 40 -72 0 0 0.3 0.3 {}
+T {-} 40 54 0 0 0.3 0.3 {}
+T {ideal} -25 -8 0 0 0.25 0.25 {}
+T {@name} 0 -90 0 0 0.25 0.25 {}
+T {vcm} 5 85 0 0 0.2 0.2 {layer=7}
