@@ -1,0 +1,18 @@
+=== 1 DC sign check 10 mV differential in
+lp_out = 9.998571e-03
+lp_cm = 1.650000e+00
+=== 2 LP corner Q code 2 F = 171 62 25 7
+f3db                =  2.03463e+04
+f3db                =  5.07489e+04
+f3db                =  1.02980e+05
+f3db                =  2.06228e+05
+=== 3 BP peak at F = 25 Q code 0 then 31
+bp_peak             =  -5.99305e+00 at=  1.03514e+05
+bp_peak             =  1.13329e+01 at=  1.03514e+05
+=== 4 HP mode F = 25 Q code 2
+hp_10k              =  -4.06414e+01
+hp_1meg             =  -1.02412e-02
+=== 5 A1 input CM per volt of AIN single-ended drive Q code 0 2 31
+a1_cm               =  1.25000e-01
+a1_cm               =  1.45833e-01
+a1_cm               =  2.19512e-01
