@@ -5,69 +5,42 @@ V {}
 S {}
 F {}
 E {}
-T {Biquad cell testbench (Sky130 amplifiers, Rs and Cs, 
-ideal current sources and switches)} -460 -420 0 0 0.6 0.6 {}
-N -640 140 -640 150 {lab=GND}
-N -640 150 -540 150 {lab=GND}
-N -540 140 -540 150 {lab=GND}
-N -580 150 -580 160 {lab=GND}
-N -640 60 -640 80 {lab=vdd}
-N -540 60 -540 80 {lab=vss}
-N -420 140 -420 160 {lab=vcm}
-N -300 140 -300 160 {lab=vcm}
-N -420 160 -360 160 {lab=vcm}
-N -360 160 -300 160 {lab=vcm}
-N -360 160 -360 190 {lab=vcm}
-N -360 250 -360 260 {lab=GND}
-N -120 230 -120 260 {lab=vbn_tail}
-N -120 260 -120 300 {lab=vbn_tail}
-N -120 260 -40 260 {lab=vbn_tail}
-N -80 330 -40 330 {lab=vbn_tail}
-N -40 260 -40 330 {lab=vbn_tail}
-N 120 230 120 260 {lab=vbn_out}
-N 120 260 120 300 {lab=vbn_out}
-N 20 260 120 260 {lab=vbn_out}
-N 20 330 80 330 {lab=vbn_out}
-N 20 260 20 330 {lab=vbn_out}
-N -120 400 -10 400 {lab=vss}
-N -10 400 120 400 {lab=vss}
-N 120 150 120 170 {lab=vdd}
-N -120 150 -120 170 {lab=vdd}
-N -120 360 -120 400 {lab=vss}
-N -130 330 -120 330 {lab=vss}
-N -130 330 -130 370 {lab=vss}
-N -130 370 -120 370 {lab=vss}
-N 120 330 130 330 {lab=vss}
-N 130 330 130 370 {lab=vss}
-N 120 370 130 370 {lab=vss}
-N 120 360 120 400 {lab=vss}
-N -300 -20 -300 80 {}
-N -300 -20 -100 -20 {}
-N -420 20 -420 80 {}
-N -420 20 -310 20 {}
-N -310 20 -100 20 {}
-N -20 70 -20 100 {}
-N 20 70 20 100 {}
-N -40 -110 -40 -80 {}
-N 0 -140 0 -80 {}
-N 40 -110 40 -80 {}
-N 100 -40 160 -40 {}
-N 100 -20 160 -20 {}
-N 100 20 160 20 {}
-N 100 40 160 40 {}
-C {devices/vsource.sym} -640 110 0 0 {name=Vdd value=3.3 savecurrent=false}
-C {devices/lab_pin.sym} -640 60 0 0 {name=l1 sig_type=std_logic lab=vdd}
-C {devices/vsource.sym} -540 110 0 0 {name=Vss value=0 savecurrent=false}
-C {devices/lab_pin.sym} -540 60 0 0 {name=l3 sig_type=std_logic lab=vss}
-C {devices/gnd.sym} -580 160 0 0 {name=l4 lab=GND}
-C {devices/vsource.sym} -420 110 0 0 {name=Vin value="dc -5m ac -0.5" savecurrent=false}
-C {devices/vsource.sym} -300 110 0 0 {name=Vip value="dc 5m ac 0.5" savecurrent=false}
-C {devices/lab_wire.sym} -310 160 0 0 {name=l8 sig_type=std_logic lab=vcm}
-C {devices/vsource.sym} -360 220 0 0 {name=Vcm value=1.65 savecurrent=false}
-C {devices/gnd.sym} -360 260 0 0 {name=l9 lab=GND}
-C {devices/isource.sym} -120 200 0 0 {name=Itail value=34u}
-C {devices/lab_pin.sym} -120 150 0 0 {name=l20 sig_type=std_logic lab=vdd}
-C {sky130_fd_pr/nfet_g5v0d10v5.sym} -100 330 0 1 {name=Mtail
+N -720 140 -720 150 {lab=GND}
+N -720 150 -620 150 {lab=GND}
+N -620 140 -620 150 {lab=GND}
+N -660 150 -660 160 {lab=GND}
+N -720 60 -720 80 {lab=vdd}
+N -620 60 -620 80 {lab=vss}
+C {devices/vsource.sym} -720 110 0 0 {name=Vdd value=3.3 savecurrent=false}
+C {devices/lab_pin.sym} -720 60 0 0 {name=l1 sig_type=std_logic lab=vdd}
+C {devices/vsource.sym} -620 110 0 0 {name=Vss value=0 savecurrent=false}
+C {devices/lab_pin.sym} -620 60 0 0 {name=l3 sig_type=std_logic lab=vss}
+C {devices/gnd.sym} -660 160 0 0 {name=l4 lab=GND}
+N -600 380 -600 410 {lab=vbn_tail}
+N -600 410 -600 450 {lab=vbn_tail}
+N -600 410 -520 410 {lab=vbn_tail}
+N -560 480 -520 480 {lab=vbn_tail}
+N -520 410 -520 480 {lab=vbn_tail}
+N -360 380 -360 410 {lab=vbn_out}
+N -360 410 -360 450 {lab=vbn_out}
+N -460 410 -360 410 {lab=vbn_out}
+N -460 480 -400 480 {lab=vbn_out}
+N -460 410 -460 480 {lab=vbn_out}
+N -600 550 -490 550 {lab=vss}
+N -490 550 -360 550 {lab=vss}
+N -360 300 -360 320 {lab=vdd}
+N -600 300 -600 320 {lab=vdd}
+N -600 510 -600 550 {lab=vss}
+N -610 480 -600 480 {lab=vss}
+N -610 480 -610 520 {lab=vss}
+N -610 520 -600 520 {lab=vss}
+N -360 480 -350 480 {lab=vss}
+N -350 480 -350 520 {lab=vss}
+N -360 520 -350 520 {lab=vss}
+N -360 510 -360 550 {lab=vss}
+C {devices/isource.sym} -600 350 0 0 {name=Itail value=34u}
+C {devices/lab_pin.sym} -600 300 0 0 {name=l20 sig_type=std_logic lab=vdd}
+C {sky130_fd_pr/nfet_g5v0d10v5.sym} -580 480 0 1 {name=Mtail
 W=40
 L=1
 nf=4
@@ -81,9 +54,9 @@ sa=0 sb=0 sd=0
 model=nfet_g5v0d10v5
 spiceprefix=X
 }
-C {devices/isource.sym} 120 200 0 0 {name=Iout value=410u}
-C {devices/lab_pin.sym} 120 150 0 1 {name=l21 sig_type=std_logic lab=vdd}
-C {sky130_fd_pr/nfet_g5v0d10v5.sym} 100 330 0 0 {name=Mout
+C {devices/isource.sym} -360 350 0 0 {name=Iout value=410u}
+C {devices/lab_pin.sym} -360 300 0 1 {name=l21 sig_type=std_logic lab=vdd}
+C {sky130_fd_pr/nfet_g5v0d10v5.sym} -380 480 0 0 {name=Mout
 W=100
 L=1
 nf=10
@@ -97,27 +70,68 @@ sa=0 sb=0 sd=0
 model=nfet_g5v0d10v5
 spiceprefix=X
 }
-C {devices/lab_wire.sym} -50 260 0 0 {name=l22 sig_type=std_logic lab=vbn_tail}
-C {devices/lab_wire.sym} 100 260 0 0 {name=l23 sig_type=std_logic lab=vbn_out}
-C {devices/lab_wire.sym} 80 400 0 0 {name=l24 sig_type=std_logic lab=vss}
+C {devices/lab_wire.sym} -530 410 0 0 {name=l22 sig_type=std_logic lab=vbn_tail}
+C {devices/lab_wire.sym} -380 410 0 0 {name=l23 sig_type=std_logic lab=vbn_out}
+C {devices/lab_wire.sym} -400 550 0 0 {name=l24 sig_type=std_logic lab=vss}
 C {biquad_cell_sky130.sym} 0 0 0 0 {name=x1}
-C {devices/lab_wire.sym} -160 -20 0 0 {name=l61 sig_type=std_logic lab=inp}
-C {devices/lab_wire.sym} -160 20 0 0 {name=l62 sig_type=std_logic lab=inn}
-C {devices/lab_pin.sym} -20 100 0 0 {name=l63 sig_type=std_logic lab=vcm}
-C {devices/lab_pin.sym} 20 100 0 1 {name=l64 sig_type=std_logic lab=vss}
-C {devices/lab_pin.sym} -40 -110 0 0 {name=l65 sig_type=std_logic lab=vdd}
-C {devices/lab_pin.sym} 0 -140 0 0 {name=l66 sig_type=std_logic lab=vbn_tail}
-C {devices/lab_pin.sym} 40 -110 0 1 {name=l67 sig_type=std_logic lab=vbn_out}
-C {devices/lab_pin.sym} 160 -40 0 1 {name=l68 sig_type=std_logic lab=bpp}
-C {devices/lab_pin.sym} 160 -20 0 1 {name=l69 sig_type=std_logic lab=bpn}
-C {devices/lab_pin.sym} 160 20 0 1 {name=l70 sig_type=std_logic lab=lpp}
-C {devices/lab_pin.sym} 160 40 0 1 {name=l71 sig_type=std_logic lab=lpn}
-C {devices/code_shown.sym} 520 -420 0 0 {name=NGSPICE only_toplevel=true
+N -320 -20 -320 80 {}
+N -320 -20 -240 -20 {}
+C {devices/lab_wire.sym} -265 -20 0 0 {name=l61 sig_type=std_logic lab=inp}
+N -420 20 -420 80 {}
+N -420 20 -330 20 {}
+N -330 20 -240 20 {}
+C {devices/lab_wire.sym} -265 20 0 0 {name=l62 sig_type=std_logic lab=inn}
+C {devices/vsource.sym} -320 110 0 0 {name=Vip value="dc 5m ac 0.5" savecurrent=false}
+C {devices/vsource.sym} -420 110 0 0 {name=Vin value="dc -5m ac -0.5" savecurrent=false}
+N -420 140 -420 160 {}
+N -320 140 -320 160 {}
+N -420 160 -370 160 {}
+N -370 160 -320 160 {}
+C {devices/lab_wire.sym} -335 160 0 0 {name=l63 sig_type=std_logic lab=vcm}
+N -370 160 -370 180 {}
+C {devices/vsource.sym} -370 210 0 0 {name=Vcm value="1.65" savecurrent=false}
+N -370 240 -370 260 {}
+C {devices/gnd.sym} -370 260 0 0 {name=l64 lab=GND}
+N -100 -130 -100 -100 {}
+C {devices/lab_pin.sym} -100 -130 0 0 {name=l65 sig_type=std_logic lab=vdd}
+N -60 -160 -60 -100 {}
+C {devices/lab_pin.sym} -60 -160 0 0 {name=l66 sig_type=std_logic lab=vcm}
+N 0 -190 0 -100 {}
+C {devices/lab_pin.sym} 0 -190 0 0 {name=l67 sig_type=std_logic lab=vbn_tail}
+N 40 -160 40 -100 {}
+C {devices/lab_pin.sym} 40 -160 0 1 {name=l68 sig_type=std_logic lab=vbn_out}
+N 100 -130 100 -100 {}
+C {devices/lab_pin.sym} 100 -130 0 1 {name=l69 sig_type=std_logic lab=vss}
+N 240 -40 300 -40 {}
+C {devices/lab_pin.sym} 300 -40 0 1 {name=l70 sig_type=std_logic lab=bpp}
+N 240 -20 300 -20 {}
+C {devices/lab_pin.sym} 300 -20 0 1 {name=l71 sig_type=std_logic lab=bpn}
+N 240 20 300 20 {}
+C {devices/lab_pin.sym} 300 20 0 1 {name=l72 sig_type=std_logic lab=lpp}
+N 240 40 300 40 {}
+C {devices/lab_pin.sym} 300 40 0 1 {name=l73 sig_type=std_logic lab=lpn}
+C {bits8.sym} -180 220 0 0 {name=x2 code=F}
+N -200 100 -200 170 {}
+N -160 100 -160 170 {}
+C {devices/lab_pin.sym} -200 140 0 0 {name=l74 sig_type=std_logic lab=f[7:0]}
+C {devices/lab_pin.sym} -160 140 0 1 {name=l75 sig_type=std_logic lab=fb[7:0]}
+C {devices/lab_pin.sym} -250 220 0 0 {name=l76 sig_type=std_logic lab=vdd}
+C {bits5.sym} 0 220 0 0 {name=x3 code=QC}
+N -20 100 -20 170 {}
+N 20 100 20 170 {}
+C {devices/lab_pin.sym} -20 140 0 0 {name=l77 sig_type=std_logic lab=q[4:0]}
+C {devices/lab_pin.sym} 20 140 0 1 {name=l78 sig_type=std_logic lab=qb[4:0]}
+C {devices/lab_pin.sym} -70 220 0 0 {name=l79 sig_type=std_logic lab=vdd}
+C {bits1.sym} 180 220 0 0 {name=x4 code=HP}
+N 160 100 160 170 {}
+N 200 100 200 170 {}
+C {devices/lab_pin.sym} 160 140 0 0 {name=l80 sig_type=std_logic lab=hp}
+C {devices/lab_pin.sym} 200 140 0 1 {name=l81 sig_type=std_logic lab=hpb}
+C {devices/lab_pin.sym} 110 220 0 0 {name=l82 sig_type=std_logic lab=vdd}
+C {devices/code_shown.sym} 480 -420 0 0 {name=NGSPICE only_toplevel=true
 value="
 .temp 27
 .param F=25 QC=2 HP=0
-* ideal mode switches: closed = 1 mOhm, open = 1e12 Ohm
-.param SWR=\{1e-3+1e12*HP\} SWC=\{1e-3+1e12*(1-HP)\}
 * starting guess, so the solver always finds the real operating point
 .nodeset v(bpp)=1.65 v(bpn)=1.65 v(lpp)=1.65 v(lpn)=1.65
 .nodeset v(x1.x1p)=1.65 v(x1.x1n)=1.65 v(x1.x2p)=1.65 v(x1.x2n)=1.65
@@ -140,7 +154,7 @@ foreach fc 171 62 25 7
   let lpdb = vdb(lpp,lpn)
   let bpdb = vdb(bpp,bpn)
   meas ac f3db when lpdb=-3.0103 fall=1
-  wrdata ../plot_simulations/data/sky130_F\{$fc\}_Q2.txt lpdb bpdb
+  wrdata ../plot_simulations/data/switches_F\{$fc\}_Q2.txt lpdb bpdb
 end
 
 echo === 3 BP peak at F = 25, Q code 0 then 31
@@ -152,7 +166,7 @@ foreach qc 0 31
   let lpdb = vdb(lpp,lpn)
   let bpdb = vdb(bpp,bpn)
   meas ac bp_peak max bpdb
-  wrdata ../plot_simulations/data/sky130_F25_Q\{$qc\}.txt lpdb bpdb
+  wrdata ../plot_simulations/data/switches_F25_Q\{$qc\}.txt lpdb bpdb
 end
 
 echo === 4 HP mode, F = 25, Q code 2
@@ -177,8 +191,10 @@ foreach qc 0 2 31
 end
 .endc
 "}
-C {devices/code_shown.sym} -660 -280 0 0 {name=MODELS only_toplevel=true
+C {devices/code_shown.sym} -740 -260 0 0 {name=MODELS only_toplevel=true
 format="tcleval( @value )"
 value="
 .lib $::SKYWATER_MODELS/sky130.lib.spice tt
 "}
+T {Biquad cell testbench (all Sky130, ideal bias)} -740 -380 0 0 0.6 0.6 {}
+T {F sets the frequency, QC the Q, HP = 1 the highpass mode} -740 -335 0 0 0.35 0.35 {}
