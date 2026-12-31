@@ -192,5 +192,4 @@ N -160 -80 -120 -80 {}
 C {devices/ipin.sym} -160 -80 0 0 {name=p21 lab=vdd}
 C {devices/opin.sym} 1100 0 0 0 {name=p22 lab=b[7:0]}
 C {devices/opin.sym} 1100 40 0 0 {name=p23 lab=bb[7:0]}
-T {Testbench helper: turns the number "code" into 8 logic levels, 0 or vdd} -160 -200 0 0 0.4 0.4 {}
-T {b is the number in binary, bb is every bit inverted. Each source multiplies vdd by 0 or 1} -160 -160 0 0 0.28 0.28 {}
+T {Decimal code to 8 bits (0 / vdd)} -160 -200 0 0 0.28 0.28 {}

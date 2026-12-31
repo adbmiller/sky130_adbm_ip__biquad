@@ -65,6 +65,5 @@ C {devices/ipin.sym} -440 0 0 0 {name=p4 lab=on}
 C {devices/ipin.sym} 440 0 0 1 {name=p5 lab=onb}
 C {devices/iopin.sym} -440 -170 0 1 {name=p6 lab=vdd}
 C {devices/iopin.sym} -440 310 0 1 {name=p7 lab=vss}
-T {One unit of the capacitor bank} -440 -290 0 0 0.5 0.5 {}
-T {Two stacked 7 um x 7 um MIM capacitors in parallel (0.2045 pF at tt) and the smallest switch.
-vg goes to the amplifier input, so the switch sees almost no signal voltage.} -440 -245 0 0 0.28 0.28 {}
+T {Two 7 um x 7 um MIM caps in parallel, 0.2045 pF (tt)
+vg: amp input side} -440 -245 0 0 0.28 0.28 {}

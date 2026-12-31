@@ -177,11 +177,11 @@ C {devices/opin.sym} -1060 720 0 0 {name=p52 lab=iomb_h}
 C {devices/iopin.sym} -60 640 0 0 {name=p53 lab=vdd}
 C {devices/iopin.sym} -60 680 0 0 {name=p54 lab=dvdd}
 C {devices/iopin.sym} -60 720 0 0 {name=p55 lab=vss}
-T {Inputs 1.8 V (dvdd), logic and outputs 3.3 V (vdd)} -1580 -770 0 0 0.28 0.28 {}
+T {Inputs run at 1.8 V (dvdd), logic and outputs at 3.3 V (vdd)} -1580 -770 0 0 0.28 0.28 {}
 T {a[1:0]
  00    F1
  01    F2
  10    M1 [6:5], Q1 [4:0]
  11    M2 [6:5], Q2 [4:0]} -60 -820 0 0 0.28 0.28 {}
-T {enable = 0 or reset = 1: F = 0, Q = 0, M = 11 (bypass)} -420 560 0 0 0.24 0.24 {}
-T {M stored inverted} -680 -540 0 0 0.22 0.22 {}
+T {When enable = 0 or reset = 1: F = 0, Q = 0, M = 11 (bypass)} -420 560 0 0 0.24 0.24 {}
+T {M is stored inverted} -680 -540 0 0 0.22 0.22 {}

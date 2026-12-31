@@ -5,7 +5,6 @@ V {}
 S {}
 F {}
 E {}
-T {Biquad cell testbench (ideal Rs, Cs, single pole amps)} 60 -560 0 0 0.7 0.7 {}
 N 770 -220 1050 -220 {lab=inp}
 N 940 -180 1050 -180 {lab=inn}
 N 770 -220 770 -180 {lab=inp}

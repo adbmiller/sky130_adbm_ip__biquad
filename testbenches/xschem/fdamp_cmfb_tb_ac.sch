@@ -5,7 +5,6 @@ V {}
 S {}
 F {}
 E {}
-T {Two-stage amplifier with CMFB testbench (ideal bias)} -660 -440 0 0 0.6 0.6 {}
 N -40 -160 -40 -130 {lab=vdd}
 N -420 -50 -420 80 {lab=inn}
 N -420 -50 -80 -50 {lab=inn}

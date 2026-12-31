@@ -129,7 +129,7 @@ C {devices/lab_pin.sym} -140 300 0 1 {name=l17 sig_type=std_logic lab=vcm}
 C {devices/iopin.sym} -160 340 0 1 {name=p_vss lab=vss}
 N -160 340 -140 340 {}
 C {devices/lab_pin.sym} -140 340 0 1 {name=l18 sig_type=std_logic lab=vss}
-T {Biquad cell: Sky130 resistors and capacitors, ideal amplifiers and switches} -200 -560 0 0 0.6 0.6 {}
-T {Crossed R2 pair: LP out- feeds the + half,
-LP out+ feeds the - half (replaces the inverter)} 860 -450 0 0 0.3 0.3 {}
-T {Mode switches (ideal): SWR connects Rin when HP=0, SWC connects Cff when HP=1} -200 460 0 0 0.3 0.3 {}
+T {Ideal amps and switches} -200 -560 0 0 0.3 0.3 {}
+T {Crossed R2 pair: LP out- feeds + half,
+LP out+ feeds - half} 860 -450 0 0 0.3 0.3 {}
+T {SWR on with HP = 0, SWC on with HP = 1} -200 460 0 0 0.3 0.3 {}

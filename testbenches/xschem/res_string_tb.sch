@@ -94,5 +94,4 @@ format="tcleval( @value )"
 value="
 .lib $::SKYWATER_MODELS/sky130.lib.spice tt
 "}
-T {Q resistor string testbench} -560 -370 0 0 0.6 0.6 {}
-T {x3 is the filter's fixed 208 kOhm resistor, so Q = R(x1) / R(x3)} -560 -310 0 0 0.3 0.3 {}
+T {x3: fixed 208 kOhm, Q = R(x1) / R(x3)} -560 -310 0 0 0.3 0.3 {}

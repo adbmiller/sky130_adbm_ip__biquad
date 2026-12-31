@@ -31,5 +31,4 @@ C {devices/gnd.sym} -60 80 0 0 {name=l3 lab=GND}
 C {devices/ipin.sym} -160 -80 0 0 {name=p4 lab=vdd}
 C {devices/opin.sym} 460 0 0 0 {name=p5 lab=b}
 C {devices/opin.sym} 460 40 0 0 {name=p6 lab=bb}
-T {Testbench helper: code = 0 or 1 becomes a logic level, 0 or vdd} -160 -200 0 0 0.4 0.4 {}
-T {bb is the opposite of b} -160 -160 0 0 0.28 0.28 {}
+T {Code to 1 bit (0 / vdd)} -160 -200 0 0 0.28 0.28 {}

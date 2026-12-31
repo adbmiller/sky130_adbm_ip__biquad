@@ -93,6 +93,5 @@ format="tcleval( @value )"
 value="
 .lib $::SKYWATER_MODELS/sky130.lib.spice tt
 "}
-T {CMOS switch testbench} -660 -340 0 0 0.6 0.6 {}
-T {Closed switch: Vtest puts 10 mV across it, Vsig sweeps the voltage} -240 -300 0 0 0.3 0.3 {}
-T {Open switch: a is 1 V above b} -240 150 0 0 0.3 0.3 {}
+T {Closed: 10 mV across (Vtest), Vsig sweeps the level} -240 -300 0 0 0.3 0.3 {}
+T {Open: a 1 V above b} -240 150 0 0 0.3 0.3 {}

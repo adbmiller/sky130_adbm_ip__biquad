@@ -5,12 +5,12 @@ V {}
 S {}
 F {}
 E {}
-T {Ideal Tow-Thomas biquad cell (ideal Rs, Cs, and single-pole, finite gain amplifiers)} 40 -540 0 0 0.6 0.6 {}
-T {Crossed R2 pair: LP out- feeds the + half,
-LP out+ feeds the - half (replaces the inverter)} 850 -440 0 0 0.3 0.3 {}
+T {Ideal Rs, Cs and single-pole amps} 40 -540 0 0 0.3 0.3 {}
+T {Crossed R2 pair: LP out- feeds + half,
+LP out+ feeds - half} 850 -440 0 0 0.3 0.3 {}
 T {HP=0: Rin input, LP at lpp/lpn, BP at bpp/bpn
 HP=1: Cff input, HP at bpp/bpn
-R, CV, RQ, RIN, CFF, A0, GBW are set in the testbench} 40 460 0 0 0.3 0.3 {}
+R, CV, RQ, RIN, CFF, A0, GBW are set in testbench} 40 460 0 0 0.3 0.3 {}
 N 40 -50 190 -50 {}
 N 250 -50 440 -50 {}
 N 140 -150 140 -50 {}

@@ -154,5 +154,4 @@ format="tcleval( @value )"
 value="
 .lib $::SKYWATER_MODELS/sky130.lib.spice tt
 "}
-T {Biquad start-up testbench, both inputs at 0 V} -740 -380 0 0 0.6 0.6 {}
-T {F sets the frequency, QC the Q, HP = 1 the highpass mode} -740 -335 0 0 0.35 0.35 {}
+T {F: frequency code, QC: Q code, HP = 1: highpass} -740 -335 0 0 0.35 0.35 {}

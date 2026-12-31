@@ -291,5 +291,4 @@ N 220 290 230 290 {}
 N -40 320 20 320 {}
 N 20 320 220 320 {}
 C {devices/lab_pin.sym} -40 320 0 0 {name=l24 sig_type=std_logic lab=vss}
-T {Start-up: Ms1 and Ms2 always pull a little current from n1 and n2 (46 nA each).
-Without them the amplifier can stay off when its inputs and outputs are all near 0 V.} -260 360 0 0 0.25 0.25 {}
+T {Start-up uses Ms1, Ms2 (46 nA each)} -260 360 0 0 0.25 0.25 {}

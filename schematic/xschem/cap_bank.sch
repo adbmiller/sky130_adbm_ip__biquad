@@ -128,5 +128,4 @@ C {devices/iopin.sym} -140 100 0 1 {name=p21 lab=out}
 C {devices/iopin.sym} -140 140 0 1 {name=p22 lab=vss}
 C {devices/ipin.sym} -140 200 0 0 {name=p23 lab=f[7:0]}
 C {devices/ipin.sym} -140 230 0 0 {name=p24 lab=fb[7:0]}
-T {Programmable capacitor bank: (11 + F) units, F = 0 to 255} -140 -240 0 0 0.5 0.5 {}
-T {The first 11 units are always on. Bit i of F switches 2^i units. fb is the opposite of f} -140 -195 0 0 0.28 0.28 {}
+T {(11 + F) units: 11 always on, f[i] switches 2^i} -140 -195 0 0 0.28 0.28 {}

@@ -55,5 +55,4 @@ C {devices/ipin.sym} -440 0 0 0 {name=p3 lab=on}
 C {devices/ipin.sym} 440 0 0 1 {name=p4 lab=onb}
 C {devices/iopin.sym} -440 -170 0 1 {name=p5 lab=vdd}
 C {devices/iopin.sym} -440 170 0 1 {name=p6 lab=vss}
-T {CMOS switch, 8 um NMOS and 16 um PMOS} -440 -260 0 0 0.5 0.5 {}
-T {Closed when on = vdd and onb = vss: about 600 ohm near mid-supply} -440 -220 0 0 0.3 0.3 {}
+T {Closed when on = vdd, ~600 ohm at mid-supply} -440 -220 0 0 0.3 0.3 {}

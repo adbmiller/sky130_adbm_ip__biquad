@@ -5,7 +5,6 @@ V {}
 S {}
 F {}
 E {}
-T {Common-mode feedback for the two-stage amplifier} -300 -340 0 0 0.5 0.5 {}
 N -140 -270 -120 -270 {lab=vdd}
 N -180 -200 -160 -200 {lab=#net1}
 N -180 -200 -180 -150 {lab=#net1}

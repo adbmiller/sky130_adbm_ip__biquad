@@ -50,4 +50,3 @@ C {devices/ipin.sym} -160 260 0 0 {name=p9 lab=vbn_out}
 N 370 70 370 140 {}
 N 340 140 370 140 {}
 C {devices/ipin.sym} 340 140 0 0 {name=p10 lab=vcm}
-T {Two-stage fully differential amplifier with CMFB} -160 -310 0 0 0.5 0.5 {}

@@ -77,7 +77,6 @@ format="tcleval( @value )"
 value="
 .lib $::SKYWATER_MODELS/sky130.lib.spice tt
 "}
-T {Programmable capacitor bank testbench} -560 -340 0 0 0.6 0.6 {}
 C {bits8.sym} 0 170 0 0 {name=x2 code=F}
 N -20 60 -20 120 {}
 N 20 60 20 120 {}

@@ -5,8 +5,6 @@ V {}
 S {}
 F {}
 E {}
-T {Fixed filter resistor: 208 kOhm at tt, 27 C
-xhigh_po poly (2 kOhm/sq), 0.69 um x 66 um} 0 -140 0 0 0.3 0.3 {}
 C {sky130_fd_pr/res_xhigh_po.sym} 200 0 0 0 {name=R1
 W=0.69
 L=66

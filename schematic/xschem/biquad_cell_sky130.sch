@@ -256,8 +256,7 @@ C {devices/ipin.sym} 0 500 0 0 {name=p84 lab=q[4:0]}
 C {devices/ipin.sym} 0 535 0 0 {name=p85 lab=qb[4:0]}
 C {devices/ipin.sym} 0 570 0 0 {name=p86 lab=hp}
 C {devices/ipin.sym} 0 605 0 0 {name=p87 lab=hpb}
-T {Biquad cell: Sky130 amplifiers, resistors, capacitors and switches} -240 -740 0 0 0.6 0.6 {}
-T {Lowpass and bandpass: hp = 0, Rin connected. Highpass: hp = vdd, Cff connected
-f and q set the frequency and Q. fb, qb and hpb are the inverted bits} -240 -690 0 0 0.35 0.35 {}
-T {Crossed R2 pair: LP out- feeds the + half,
-LP out+ feeds the - half (replaces the inverter)} 860 -590 0 0 0.3 0.3 {}
+T {hp = 0: LP and BP (Rin)
+hp = vdd: HP (Cff)} -240 -690 0 0 0.35 0.35 {}
+T {Crossed R2 pair: LP out- feeds + half,
+LP out+ feeds - half} 860 -590 0 0 0.3 0.3 {}

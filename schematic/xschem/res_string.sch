@@ -133,6 +133,7 @@ C {devices/iopin.sym} -400 60 0 1 {name=p23 lab=vss}
 C {devices/iopin.sym} -400 150 0 1 {name=p24 lab=vdd}
 C {devices/ipin.sym} -400 180 0 0 {name=p25 lab=q[4:0]}
 C {devices/ipin.sym} -400 210 0 0 {name=p26 lab=qb[4:0]}
-T {Q-setting resistor: 104 kOhm + 20.8 kOhm x QC, QC = 0 to 31} -400 -330 0 0 0.5 0.5 {}
-T {b goes to the band-pass output, a to the amplifier input. Q = 0.5 + 0.1 x QC.
-A bit at 0 closes its switch and shorts out that resistor. qb is the opposite of q.} -400 -290 0 0 0.28 0.28 {}
+T {R = 104 kOhm + 20.8 kOhm x QC
+Q = 0.5 + 0.1 x QC
+q[i] = 0 shorts the resistor
+a: amp input, b: BP output} -400 -290 0 0 0.28 0.28 {}
