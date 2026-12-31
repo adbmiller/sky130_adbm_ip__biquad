@@ -77,23 +77,9 @@ format="tcleval( @value )"
 value="
 .lib $::SKYWATER_MODELS/sky130.lib.spice tt
 "}
-C {devices/code_shown.sym} -560 190 0 0 {name=CODE_BITS only_toplevel=true
-value="
-Vf0 f[0] 0 \{3.3*(floor(F/1)-2*floor(F/2))\}
-Vf1 f[1] 0 \{3.3*(floor(F/2)-2*floor(F/4))\}
-Vf2 f[2] 0 \{3.3*(floor(F/4)-2*floor(F/8))\}
-Vf3 f[3] 0 \{3.3*(floor(F/8)-2*floor(F/16))\}
-Vf4 f[4] 0 \{3.3*(floor(F/16)-2*floor(F/32))\}
-Vf5 f[5] 0 \{3.3*(floor(F/32)-2*floor(F/64))\}
-Vf6 f[6] 0 \{3.3*(floor(F/64)-2*floor(F/128))\}
-Vf7 f[7] 0 \{3.3*(floor(F/128)-2*floor(F/256))\}
-Efb0 fb[0] 0 vol='3.3-v(f[0])'
-Efb1 fb[1] 0 vol='3.3-v(f[1])'
-Efb2 fb[2] 0 vol='3.3-v(f[2])'
-Efb3 fb[3] 0 vol='3.3-v(f[3])'
-Efb4 fb[4] 0 vol='3.3-v(f[4])'
-Efb5 fb[5] 0 vol='3.3-v(f[5])'
-Efb6 fb[6] 0 vol='3.3-v(f[6])'
-Efb7 fb[7] 0 vol='3.3-v(f[7])'
-"}
 T {Programmable capacitor bank testbench} -560 -340 0 0 0.6 0.6 {}
+C {bits8.sym} 0 170 0 0 {name=x2 code=F}
+N -20 60 -20 120 {}
+N 20 60 20 120 {}
+N -100 170 -70 170 {}
+C {devices/lab_pin.sym} -100 170 0 0 {name=l61 sig_type=std_logic lab=vdd}

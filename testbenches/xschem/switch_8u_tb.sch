@@ -17,7 +17,7 @@ N -620 50 -570 50 {}
 N -570 50 -520 50 {}
 N -570 50 -570 60 {}
 C {devices/gnd.sym} -570 60 0 0 {name=l3 lab=GND}
-C {switch_cff.sym} 0 -60 0 0 {name=x1}
+C {switch_8u.sym} 0 -60 0 0 {name=x1}
 N 0 -130 0 -100 {}
 C {devices/lab_pin.sym} 0 -130 0 1 {name=l4 sig_type=std_logic lab=vdd}
 N 0 -20 0 10 {}
@@ -26,7 +26,7 @@ N -20 -110 -20 -100 {}
 C {devices/lab_pin.sym} -20 -110 0 0 {name=l6 sig_type=std_logic lab=vdd}
 N -20 -20 -20 -10 {}
 C {devices/lab_pin.sym} -20 -10 0 0 {name=l7 sig_type=std_logic lab=vss}
-C {switch_cff.sym} 0 260 0 0 {name=x2}
+C {switch_8u.sym} 0 260 0 0 {name=x2}
 N 0 190 0 220 {}
 C {devices/lab_pin.sym} 0 190 0 1 {name=l8 sig_type=std_logic lab=vss}
 N 0 300 0 330 {}
@@ -75,7 +75,7 @@ meas dc ron_1p30 find ron at=1.30
 meas dc ron_1p65 find ron at=1.65
 meas dc ron_2p00 find ron at=2.00
 meas dc ron_max max ron
-wrdata ../plot_simulations/data/switch_cff_ron.txt ron
+wrdata ../plot_simulations/data/switch_8u_ron.txt ron
 
 echo === 2 Open switch: leakage with 1 V across it
 op
@@ -93,6 +93,6 @@ format="tcleval( @value )"
 value="
 .lib $::SKYWATER_MODELS/sky130.lib.spice tt
 "}
-T {Highpass switch testbench} -660 -340 0 0 0.6 0.6 {}
+T {CMOS switch testbench} -660 -340 0 0 0.6 0.6 {}
 T {Closed switch: Vtest puts 10 mV across it, Vsig sweeps the voltage} -240 -300 0 0 0.3 0.3 {}
 T {Open switch: a is 1 V above b} -240 150 0 0 0.3 0.3 {}
