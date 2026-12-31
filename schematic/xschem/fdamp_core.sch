@@ -241,3 +241,55 @@ C {lab_wire.sym} 90 20 0 0 {name=p11 sig_type=std_logic lab=tail}
 C {lab_wire.sym} 280 -90 0 0 {name=p12 sig_type=std_logic lab=n2}
 C {lab_wire.sym} -20 -90 0 0 {name=p13 sig_type=std_logic lab=n1}
 C {lab_wire.sym} 130 -30 0 0 {name=p14 sig_type=std_logic lab=vss}
+C {sky130_fd_pr/nfet_g5v0d10v5.sym} 40 250 0 1 {name=Ms1
+W=0.5
+L=8
+nf=1
+mult=1
+ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
+pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
+as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
+ps="expr('2*int((@nf + 2)/2) * (@W / @nf + 0.29)')"
+nrd="expr('0.29 / @W ')" nrs="expr('0.29 / @W ')"
+sa=0 sb=0 sd=0
+model=nfet_g5v0d10v5
+spiceprefix=X
+}
+C {sky130_fd_pr/nfet_g5v0d10v5.sym} 200 250 0 0 {name=Ms2
+W=0.5
+L=8
+nf=1
+mult=1
+ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
+pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
+as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
+ps="expr('2*int((@nf + 2)/2) * (@W / @nf + 0.29)')"
+nrd="expr('0.29 / @W ')" nrs="expr('0.29 / @W ')"
+sa=0 sb=0 sd=0
+model=nfet_g5v0d10v5
+spiceprefix=X
+}
+N 60 250 120 250 {}
+N 120 250 180 250 {}
+C {devices/lab_wire.sym} 150 250 0 0 {name=l21 sig_type=std_logic lab=vbn_tail}
+N 20 200 20 220 {}
+N -40 200 20 200 {}
+C {devices/lab_pin.sym} -40 200 0 0 {name=l22 sig_type=std_logic lab=n1}
+N 220 200 220 220 {}
+N 220 200 280 200 {}
+C {devices/lab_pin.sym} 280 200 0 1 {name=l23 sig_type=std_logic lab=n2}
+N 20 280 20 290 {}
+N 20 290 20 320 {}
+N 10 250 20 250 {}
+N 10 250 10 290 {}
+N 10 290 20 290 {}
+N 220 280 220 290 {}
+N 220 290 220 320 {}
+N 220 250 230 250 {}
+N 230 250 230 290 {}
+N 220 290 230 290 {}
+N -40 320 20 320 {}
+N 20 320 220 320 {}
+C {devices/lab_pin.sym} -40 320 0 0 {name=l24 sig_type=std_logic lab=vss}
+T {Start-up: Ms1 and Ms2 always pull a little current from n1 and n2 (46 nA each).
+Without them the amplifier can stay off when its inputs and outputs are all near 0 V.} -260 360 0 0 0.25 0.25 {}
