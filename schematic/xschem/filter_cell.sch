@@ -53,9 +53,9 @@ C {devices/lab_pin.sym} -100 -130 0 0 {name=l11 sig_type=std_logic lab=vdd}
 N -60 -160 -60 -100 {}
 C {devices/lab_pin.sym} -60 -160 0 0 {name=l12 sig_type=std_logic lab=vcm}
 N 0 -130 0 -100 {}
-C {devices/lab_pin.sym} 0 -130 0 0 {name=l13 sig_type=std_logic lab=vbn_tail}
+C {devices/lab_pin.sym} 0 -130 0 0 {name=l13 sig_type=std_logic lab=itail}
 N 40 -160 40 -100 {}
-C {devices/lab_pin.sym} 40 -160 0 1 {name=l14 sig_type=std_logic lab=vbn_out}
+C {devices/lab_pin.sym} 40 -160 0 1 {name=l14 sig_type=std_logic lab=iout}
 N 100 -130 100 -100 {}
 C {devices/lab_pin.sym} 100 -130 0 1 {name=l15 sig_type=std_logic lab=vss}
 N -200 100 -200 140 {}
@@ -107,6 +107,16 @@ C {devices/ipin.sym} -480 405 0 0 {name=p31 lab=qb[4:0]}
 C {devices/iopin.sym} -480 460 0 1 {name=p32 lab=vdd}
 C {devices/iopin.sym} -480 495 0 1 {name=p33 lab=vss}
 C {devices/iopin.sym} -480 530 0 1 {name=p34 lab=vcm}
-C {devices/ipin.sym} -480 565 0 0 {name=p35 lab=vbn_tail}
-C {devices/ipin.sym} -480 600 0 0 {name=p36 lab=vbn_out}
 T {m = 00 LP, 01 BP, 10 HP, 11 bypass} -480 -385 0 0 0.28 0.28 {}
+C {bias_cell.sym} -190 400 0 0 {name=x4}
+N -330 360 -280 360 {}
+N -330 400 -280 400 {}
+N -330 440 -280 440 {}
+C {devices/ipin.sym} -330 360 0 0 {name=p35 lab=itail}
+C {devices/ipin.sym} -330 400 0 0 {name=p36 lab=iout}
+C {devices/ipin.sym} -330 440 0 0 {name=p37 lab=enb}
+N -190 480 -190 500 {}
+C {devices/lab_pin.sym} -190 500 0 0 {name=l38 sig_type=std_logic lab=vss}
+N 140 -100 140 -160 {}
+C {devices/lab_pin.sym} 140 -160 0 1 {name=l39 sig_type=std_logic lab=en}
+C {devices/ipin.sym} -480 565 0 0 {name=p40 lab=en}

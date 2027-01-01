@@ -260,3 +260,8 @@ T {hp = 0: LP and BP (Rin)
 hp = vdd: HP (Cff)} -240 -690 0 0 0.35 0.35 {}
 T {Crossed R2 pair: LP out- feeds + half,
 LP out+ feeds - half} 860 -590 0 0 0.3 0.3 {}
+N 540 110 540 150 {}
+C {devices/lab_pin.sym} 540 150 0 1 {name=l90 sig_type=std_logic lab=en}
+N 1020 110 1020 150 {}
+C {devices/lab_pin.sym} 1020 150 0 1 {name=l91 sig_type=std_logic lab=en}
+C {devices/ipin.sym} 0 640 0 0 {name=p92 lab=en}

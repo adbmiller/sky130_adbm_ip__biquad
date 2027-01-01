@@ -197,3 +197,5 @@ value="
 .lib $::SKYWATER_MODELS/sky130.lib.spice tt
 "}
 T {F: frequency code, QC: Q code, HP = 1: highpass} -740 -335 0 0 0.35 0.35 {}
+N 140 -100 140 -160 {}
+C {devices/lab_pin.sym} 140 -160 0 1 {name=l90 sig_type=std_logic lab=vdd}

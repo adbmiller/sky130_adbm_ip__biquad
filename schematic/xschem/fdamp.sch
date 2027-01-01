@@ -50,3 +50,6 @@ C {devices/ipin.sym} -160 260 0 0 {name=p9 lab=vbn_out}
 N 370 70 370 140 {}
 N 340 140 370 140 {}
 C {devices/ipin.sym} 340 140 0 0 {name=p10 lab=vcm}
+N 50 130 50 340 {}
+N 50 340 -160 340 {}
+C {devices/ipin.sym} -160 340 0 0 {name=p11 lab=en}

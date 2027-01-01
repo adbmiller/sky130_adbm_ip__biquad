@@ -201,3 +201,5 @@ format="tcleval( @value )"
 value="
 .lib $::SKYWATER_MODELS/sky130.lib.spice tt
 "}
+N 50 130 50 150 {}
+C {devices/lab_pin.sym} 50 150 0 1 {name=l90 sig_type=std_logic lab=vdd}

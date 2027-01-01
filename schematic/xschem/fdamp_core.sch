@@ -292,3 +292,55 @@ N -40 320 20 320 {}
 N 20 320 220 320 {}
 C {devices/lab_pin.sym} -40 320 0 0 {name=l24 sig_type=std_logic lab=vss}
 T {Start-up uses Ms1, Ms2 (46 nA each)} -260 360 0 0 0.25 0.25 {}
+C {sky130_fd_pr/pfet_g5v0d10v5.sym} 500 250 0 1 {name=Mpd1
+W=1
+L=0.5
+nf=1
+mult=1
+ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
+pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
+as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
+ps="expr('2*int((@nf + 2)/2) * (@W / @nf + 0.29)')"
+nrd="expr('0.29 / @W ')" nrs="expr('0.29 / @W ')"
+sa=0 sb=0 sd=0
+model=pfet_g5v0d10v5
+spiceprefix=X
+}
+N 480 250 470 250 {}
+N 470 250 470 210 {}
+N 470 210 480 210 {}
+C {sky130_fd_pr/pfet_g5v0d10v5.sym} 680 250 0 0 {name=Mpd2
+W=1
+L=0.5
+nf=1
+mult=1
+ad="expr('int((@nf + 1)/2) * @W / @nf * 0.29')"
+pd="expr('2*int((@nf + 1)/2) * (@W / @nf + 0.29)')"
+as="expr('int((@nf + 2)/2) * @W / @nf * 0.29')"
+ps="expr('2*int((@nf + 2)/2) * (@W / @nf + 0.29)')"
+nrd="expr('0.29 / @W ')" nrs="expr('0.29 / @W ')"
+sa=0 sb=0 sd=0
+model=pfet_g5v0d10v5
+spiceprefix=X
+}
+N 700 250 710 250 {}
+N 710 250 710 210 {}
+N 710 210 700 210 {}
+N 420 190 480 190 {}
+N 480 190 700 190 {}
+C {devices/lab_pin.sym} 420 190 0 0 {name=l203 sig_type=std_logic lab=vdd}
+N 480 220 480 210 {}
+N 480 210 480 190 {}
+N 700 220 700 210 {}
+N 700 210 700 190 {}
+N 520 250 590 250 {}
+N 590 250 660 250 {}
+N 590 250 590 290 {}
+C {devices/ipin.sym} 590 290 3 0 {name=p25 lab=en}
+N 480 280 480 310 {}
+N 480 310 420 310 {}
+C {devices/lab_pin.sym} 420 310 0 0 {name=l204 sig_type=std_logic lab=n1}
+N 700 280 700 310 {}
+N 700 310 760 310 {}
+C {devices/lab_pin.sym} 760 310 0 1 {name=l205 sig_type=std_logic lab=n2}
+T {Power-down uses Mpd1, Mpd2 (en = 0)} 420 360 0 0 0.25 0.25 {}
