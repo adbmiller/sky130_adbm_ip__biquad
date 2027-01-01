@@ -193,21 +193,13 @@ let phase_margin = 180 + phase_unity
 print gbw phase_margin
 wrdata ../plot_simulations/data/fdamp_cmfb_dm.txt gain_db phase
 
-echo === 3 CMFB loop - case 1 LP - 2 HP slowed - 3 second cell HP
+echo === 3 CMFB loop - case 1 LP, 3 pF - case 2 54 pF
 alter @vip[acmag] = 0
 alter @vin[acmag] = 0
-foreach case 1 2 3
+foreach case 1 2
   if $case = 2
-    alter clp = 30p
-    alter cln = 30p
-    alter c.x1.cc1 = 2p
-    alter c.x1.cc2 = 2p
-  end
-  if $case = 3
     alter clp = 54p
     alter cln = 54p
-    alter c.x1.cc1 = 1p
-    alter c.x1.cc2 = 1p
   end
   * loop gain from a voltage and a current injection
   alter @vinj[acmag] = 1

@@ -151,16 +151,13 @@ sa=0 sb=0 sd=0
 model=nfet_g5v0d10v5
 spiceprefix=X
 }
-C {capa.sym} -110 -90 1 0 {name=Cc1
-m=1
-value=1p
-footprint=1206
-device="ceramic capacitor"}
-C {res.sym} -190 -90 1 0 {name=Rz1
-value=240
-footprint=1206
-device=resistor
-m=1}
+C {sky130_fd_pr/cap_mim_m3_1.sym} -110 -90 1 1 {name=Cc1 model=cap_mim_m3_1 W=21 L=21 MF=1 spiceprefix=X}
+C {sky130_fd_pr/res_generic_po.sym} -190 -90 1 0 {name=Rz1
+W=2
+L=10
+model=res_generic_po
+spiceprefix=X
+mult=1}
 C {sky130_fd_pr/nfet_g5v0d10v5.sym} 260 -30 0 1 {name=M2
 W=100
 L=2
@@ -217,16 +214,13 @@ sa=0 sb=0 sd=0
 model=nfet_g5v0d10v5
 spiceprefix=X
 }
-C {capa.sym} 350 -90 3 1 {name=Cc2
-m=1
-value=1p
-footprint=1206
-device="ceramic capacitor"}
-C {res.sym} 430 -90 3 1 {name=Rz2
-value=240
-footprint=1206
-device=resistor
-m=1}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 350 -90 3 0 {name=Cc2 model=cap_mim_m3_1 W=21 L=21 MF=1 spiceprefix=X}
+C {sky130_fd_pr/res_generic_po.sym} 430 -90 3 1 {name=Rz2
+W=2
+L=10
+model=res_generic_po
+spiceprefix=X
+mult=1}
 C {iopin.sym} -260 -220 0 1 {name=p1 lab=vdd}
 C {iopin.sym} -260 140 0 1 {name=p2 lab=vss}
 C {ipin.sym} -60 -30 0 0 {name=p3 lab=inp}

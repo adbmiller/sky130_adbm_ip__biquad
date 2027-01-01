@@ -120,17 +120,19 @@ spiceprefix=X
 }
 C {devices/lab_wire.sym} 20 -40 0 0 {name=l1 sig_type=std_logic lab=vss}
 C {devices/lab_wire.sym} 60 20 0 0 {name=l2 sig_type=std_logic lab=tail}
-C {devices/lab_wire.sym} 270 -40 0 0 {name=l3 sig_type=std_logic lab=vout_cm}
-C {devices/res.sym} 300 -80 0 0 {name=Rs1
-value=100k
-footprint=1206
-device=resistor
-m=1}
-C {devices/res.sym} 300 0 0 0 {name=Rs2
-value=100k
-footprint=1206
-device=resistor
-m=1}
+C {devices/lab_wire.sym} 240 -40 0 0 {name=l3 sig_type=std_logic lab=vout_cm}
+C {sky130_fd_pr/res_xhigh_po.sym} 300 -80 0 0 {name=Rs1
+W=0.69
+L=33
+model=res_xhigh_po
+spiceprefix=X
+mult=1}
+C {sky130_fd_pr/res_xhigh_po.sym} 300 0 0 0 {name=Rs2
+W=0.69
+L=33
+model=res_xhigh_po
+spiceprefix=X
+mult=1}
 C {devices/iopin.sym} -140 -270 0 1 {name=p4 lab=vdd}
 C {devices/iopin.sym} -20 160 0 1 {name=p5 lab=vss}
 C {devices/ipin.sym} 370 -110 0 1 {name=p6 lab=outp}
@@ -138,3 +140,8 @@ C {devices/ipin.sym} 370 30 0 1 {name=p7 lab=outn}
 C {devices/ipin.sym} -180 -40 0 0 {name=p8 lab=vcm}
 C {devices/ipin.sym} -60 80 0 0 {name=p9 lab=vbn_tail}
 C {devices/opin.sym} 370 -150 0 0 {name=p10 lab=vcmfb}
+N 280 -80 250 -80 {}
+N 250 -80 250 0 {}
+N 280 0 250 0 {}
+N 250 0 250 160 {}
+N 250 160 0 160 {}

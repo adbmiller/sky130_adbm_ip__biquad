@@ -187,6 +187,8 @@ value="
 * starting guess, so the solver always finds the real operating point
 .nodeset v(outp)=1.65 v(outn)=1.65 v(x1.bpp)=1.65 v(x1.bpn)=1.65 v(x1.lpp)=1.65 v(x1.lpn)=1.65
 .nodeset v(x1.x1.x1p)=1.65 v(x1.x1.x1n)=1.65 v(x1.x1.x2p)=1.65 v(x1.x1.x2n)=1.65
+.nodeset v(x1.x1.xa1.vcmfb)=2.07 v(x1.x1.xa1.x1.n1)=2.2 v(x1.x1.xa1.x1.n2)=2.2
+.nodeset v(x1.x1.xa2.vcmfb)=2.07 v(x1.x1.xa2.x1.n1)=2.2 v(x1.x1.xa2.x1.n2)=2.2
 .control
 set wr_singlescale
 set wr_vecnames

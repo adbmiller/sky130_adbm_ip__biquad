@@ -142,9 +142,9 @@ set wr_singlescale
 set wr_vecnames
 
 echo === Start with all outputs and inputs at 0 V
-tran 0.5u 300u uic
-meas tran bpp_end find v(bpp) at=299u
-meas tran lpp_end find v(lpp) at=299u
+tran 50n 100u 0 50n uic
+meas tran bpp_end find v(bpp) at=99u
+meas tran lpp_end find v(lpp) at=99u
 meas tran t_awake when v(lpp)=1.5 rise=1
 wrdata ../plot_simulations/data/biquad_startup.txt v(bpp) v(lpp) v(x1.xa1.x1.n1) v(x1.xa1.vcmfb)
 .endc
